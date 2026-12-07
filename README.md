@@ -15,3 +15,24 @@ Why does the count use < rather than <=, and when is the counter initialized?
 -The problem says a value equal to the target does not count so < only works. count is set to 0 before the loop so it starts clean and is not reset each pass. 
 What do your zero-match, all-match, and repeated-value tests check?
 -Target 0 checks that the count correctly stays 0 when nothing qualifies. Target 200 checks that all 10 get counted. 
+
+
+Testings:
+
+Array: 71 46 65 2 12 
+Smallest: 2
+Largest: 71
+
+**Array: 69 67 75 80 8 
+Smallest: 8
+Largest: 80
+
+Enter an integer target: 50
+Array: 4 107 96 64 52 93 88 148 138 116 
+Target: 50
+Values below target: 1
+
+Enter an integer target: 0
+Array: 21 27 12 121 109 32 127 142 75 140 
+Target: 0
+Values below target: 0
